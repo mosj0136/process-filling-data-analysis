@@ -1,0 +1,14 @@
+Filling Event Summary
+---------------------
+Samples: 121
+Time range (s): 0 to 600
+Start pressure (bar): 19.79
+End pressure (bar):   350.19
+Max pressure ramp (bar/s): 1.368
+Start temp (C): 18.43
+End temp (C):   44.90
+Max dT/dt (C/s): 0.258
+Total transferred mass (g): 7394.2
+
+Ramp anomalies (> 0.08 bar/s): 113
+Temp spike anomalies (> 0.05 C/s): 58
